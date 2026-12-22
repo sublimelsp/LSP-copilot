@@ -11,7 +11,7 @@ dependencies = [
   "requests>=2,<3",
   "typing-extensions>=4.12",
   "watchfiles>=1.1",
-  "wcmatch>=12,<13",
+  "wcmatch>=13,<14",
 ]
 
 [dependency-groups]
